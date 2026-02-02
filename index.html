@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="ml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>അഷറഫിന്റെയും നൂർജയുടെയും മകൻ അനാസ്❤️</title>
+  <style>
+    :root{
+      --text:#f5f7ff;
+      --muted:rgba(245,247,255,.78);
+      --card:rgba(12,18,40,.62);
+      --border:rgba(255,255,255,.14);
+      --glow:rgba(167,139,250,.22);
+      --accent:#a78bfa;
+      --accent2:#22d3ee;
+      --good:#34d399;
+      --warn:#fbbf24;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      color:var(--text);
+      min-height:100vh;
+      overflow-x:hidden;
+      background:#050814;
+    }
+
+    /* Blurred background image layer */
+    .bg{
+      position:fixed; inset:0;
+      background:
+        linear-gradient(180deg, rgba(5,8,20,.70), rgba(5,8,20,.78)),
+        url("images/bg.jpg");
+      background-size:cover;
+      background-position:center;
+      filter: blur(18px) saturate(1.15) contrast(1.05);
+      transform: scale(1.08);
+      z-index:-2;
+    }
+    /* Extra glow gradients */
+    .glow{
+      position:fixed; inset:-20%;
+      background:
+        radial-gradient(900px 600px at 20% 15%, rgba(167,139,250,.25), transparent 60%),
+        radial-gradient(900px 600px at 85% 20%, rgba(34,211,238,.18), transparent 62%),
+        radial-gradient(900px 600px at 50% 90%, rgba(52,211,153,.14), transparent 62%);
+      z-index:-1;
+      pointer-events:none;
+    }
+
+    .wrap{max-width:980px; margin:0 auto; padding:18px;}
+    .top{
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      margin-top:6px;
+    }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:7px 12px;
+      border-radius:999px;
+      background:rgba(255,255,255,.07);
+      border:1px solid var(--border);
+      color:var(--muted);
+      font-size:12px;
+      backdrop-filter: blur(10px);
+    }
+    .clock{font-variant-numeric: tabular-nums;}
+
+    .hero{
+      margin-top:12px;
+      border-radius:24px;
+      padding:18px;
+      background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.05));
+      border:1px solid var(--border);
+      box-shadow: 0 16px 50px rgba(0,0,0,.35);
+      backdrop-filter: blur(12px);
+      overflow:hidden;
+      position:relative;
+    }
+    .hero:before{
+      content:"";
+      position:absolute; inset:-40%;
+      background: radial-gradient(600px 400px at 30% 20%, var(--glow), transparent 60%);
+      transform: rotate(12deg);
+      pointer-events:none;
+    }
+    h1{margin:0 0 6px; font-size:28px; letter-spacing:.2px; position:relative;}
+    .sub{margin:0; color:var(--muted); line-height:1.7; position:relative;}
+    .chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; position:relative;}
+    .chip{
+      padding:8px 10px; border-radius:999px; font-size:13px;
+      background: rgba(167,139,250,.13);
+      border:1px solid rgba(167,139,250,.26);
+      color:#efeaff;
+    }
+    .chip.alt{
+      background: rgba(34,211,238,.11);
+      border:1px solid rgba(34,211,238,.23);
+      color:#d8fbff;
+    }
+    .chip.good{
+      background: rgba(52,211,153,.10);
+      border:1px solid rgba(52,211,153,.22);
+      color:#d8ffe9;
+    }
+
+    .grid{display:grid; gap:14px; margin-top:14px;}
+    @media(min-width:820px){ .grid{grid-template-columns: 1.08fr .92fr;} }
+
+    .card{
+      border-radius:20px;
+      padding:16px;
+      background: var(--card);
+      border:1px solid var(--border);
+      box-shadow: 0 14px 42px rgba(0,0,0,.35);
+      backdrop-filter: blur(12px);
+    }
+    .card h2{margin:0 0 10px; font-size:18px;}
+    .sectionTitle{
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      margin-bottom:8px;
+    }
+    .small{font-size:13px; color:var(--muted);}
+
+    /* Foreground photo card */
+    .photo{
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,.18);
+      overflow:hidden;
+      aspect-ratio: 16/11;
+      background: rgba(255,255,255,.05);
+      position:relative;
+    }
+    .photo img{
+      width:100%; height:100%;
+      object-fit:cover;
+      display:block;
+      filter: saturate(1.1) contrast(1.05);
+      transform: scale(1.02);
+    }
+    .photo .cap{
+      position:absolute; left:12px; bottom:12px;
+      display:inline-flex; gap:8px; align-items:center;
+      padding:7px 10px;
+      background: rgba(0,0,0,.45);
+      border:1px solid rgba(255,255,255,.18);
+      border-radius:999px;
+      font-size:12px;
+      backdrop-filter: blur(10px);
+    }
+
+    .thought{
+      margin-top:10px;
+      padding:14px;
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,.15);
+      background: linear-gradient(180deg, rgba(255,255,255,.10), rgba(255,255,255,.05));
+      font-size:18px;
+      line-height:1.8;
+    }
+
+    .btns{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px;}
+    button{
+      cursor:pointer;
+      border:1px solid rgba(248, 241, 241, 0.16);
+      background: rgba(247, 132, 237, 0.16);
+      color:var(--text);
+      padding:10px 12px;
+      border-radius:14px;
+      font-weight:650;
+    }
+    button.secondary{
+      background: rgba(34,211,238,.12);
+    }
+    button.good{
+      background: rgba(52,211,153,.12);
+    }
+
+    .reveal{
+      display:none;
+      margin-top:12px;
+      padding:14px;
+      border-radius:18px;
+      border:1px solid rgba(52,211,153,.26);
+      background: rgba(52,211,153,.11);
+      line-height:1.8;
+    }
+
+    .timeline{display:grid; gap:10px; margin-top:8px;}
+    .titem{
+      border-radius:18px;
+      padding:12px 12px 12px 14px;
+      border:1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      position:relative;
+    }
+    .titem:before{
+      content:"";
+      position:absolute; left:-1px; top:14px;
+      width:4px; height:18px; border-radius:12px;
+      background: linear-gradient(180deg, var(--accent), var(--accent2));
+    }
+    .tdate{font-size:12px; color:var(--muted);}
+    .ttext{margin:6px 0 0; color:var(--text); opacity:.95; line-height:1.7;}
+
+    .footer{
+      text-align:center;
+      margin:16px 0 6px;
+      color:var(--muted);
+      font-size:13px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <div class="top">
+      <div class="pill">✨ Anas’ Surprise Page</div>
+      <div class="pill clock" id="clock">--:--</div>
+    </div>
+
+    <div class="hero">
+      <h1> അഷറഫ് &  നൂർജ ❤️</h1>
+      <p class="sub">
+        ഞാൻ, <b>അനസ്</b>.  
+        നിങ്ങൾ നൽകിയ സ്‌നേഹത്തിനും കരുതലിനും ഒരു ചെറിയ നന്ദി-വെബ്സൈറ്റ് pinne fees adakkan time aayi.
+      </p>
+      <div class="chips">
+        <div class="chip">💛 മലയാളം thoughts</div>
+        <div class="chip good">🎁 Surprise reveal</div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <!-- Left: Photo + Thoughts -->
+      <div class="card">
+        <div class="sectionTitle">
+          <h2>📸 നമ്മുടെ ചിത്രം</h2>
+          <div class="small">front photo card</div>
+        </div>
+
+        <div class="photo">
+          <img src="/photo_2026-02-03_00-55-34.jpg" alt="our family photo haneena illa" />
+          <div class="cap">🫶 എന്റെ ലോകം — ഉപ്പാ & ഉമ്മാ</div>
+        </div>
+
+        <div class="sectionTitle" style="margin-top:14px;">
+          <h2>💛 ഇന്ന് നിങ്ങളുടെ thought</h2>
+          <div class="small">tap for new</div>
+        </div>
+
+        <div class="thought" id="thoughtBox">Loading…</div>
+
+        <div class="btns">
+          <button onclick="newThought()">പുതിയ Thought</button>
+          <button class="secondary" onclick="copyThought()">Copy</button>
+          <button class="good" onclick="autoMode()">Auto Mode</button>
+        </div>
+      </div>
+
+      <!-- Right: Surprise + Story -->
+      <div class="card">
+        <div class="sectionTitle">
+          <h2>🎁 Surprise</h2>
+          <div class="small">open slowly 🙂</div>
+        </div>
+
+        <p class="small" style="margin:0 0 8px; line-height:1.7;">
+          “ഈ വീട്ടിലെ സ്നേഹം ഒരു ശബ്ദമല്ല — അത് ഒരു അനുഭവമാണ്.”
+        </p>
+
+        <div class="btns">
+          <button class="good" onclick="reveal()">Surprise തുറക്കൂ</button>
+          <button class="secondary" onclick="confetti()">Confetti ✨</button>
+        </div>
+
+        <div class="reveal" id="revealBox">
+          <b>അഷറഫ്…  നൂർജ…</b><br><br>
+          നിങ്ങൾ ചെയ്ത ഓരോ ചെറിയ കാര്യവും, എനിക്ക് വലിയ ശക്തിയായി മാറി.  
+          <br><br>
+          <b>നിങ്ങൾ രണ്ടുപേരും എന്റെ ജീവിതത്തിലെ ഏറ്റവും വലിയ blessing ആണ്.</b> ❤️  
+          <br><br>
+          — നിങ്ങളുടെ മകൻ, <b>അനാസ്</b>
+        </div>
+
+        <div class="sectionTitle" style="margin-top:14px;">
+          <h2>⏳ Our Story</h2>
+          <div class="small">short timeline</div>
+        </div>
+
+        <div class="timeline">
+          <div class="titem">
+            <div class="tdate">വീട്</div>
+            <p class="ttext">വീട് ഒരു place അല്ല… നിങ്ങളുടെ സ്‌നേഹമാണ്.</p>
+          </div>
+          <div class="titem">
+            <div class="tdate">കരുതൽ</div>
+            <p class="ttext">വാക്കുകൾക്കപ്പുറം, നിങ്ങൾ നൽകിയ പിന്തുണയാണ് എന്റെ ധൈര്യം.</p>
+          </div>
+          <div class="titem">
+            <div class="tdate">ഇന്ന്</div>
+            <p class="ttext">നിങ്ങൾക്ക് വേണ്ടി ഞാൻ തയ്യാറാക്കിയ ചെറിയ നന്ദി ❤️</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">Made with ❤️ by Anas</div>
+  </div>
+
+  <script>
+    // Clock
+    function updateClock(){
+      const d=new Date();
+      const hh=String(d.getHours()).padStart(2,'0');
+      const mm=String(d.getMinutes()).padStart(2,'0');
+      document.getElementById('clock').textContent = hh + ":" + mm;
+    }
+    setInterval(updateClock, 1000);
+    updateClock();
+
+    // Thoughts (ഇവിടെ add ചെയ്യാം)
+    const thoughts = [
+      "ഉപ്പായുടെ ശാന്തമായ കരുതലും ഉമ്മയുടെ മധുരമുള്ള സ്‌നേഹവും ചേർന്നതാണ് എന്റെ ലോകം.",
+      "നിങ്ങൾക്കു മുന്നിൽ ഞാൻ വലിയവനായാലും, നിങ്ങളുടെ കണ്ണിൽ ഞാൻ എന്നും നിങ്ങളുടെ കുഞ്ഞാണ്.",
+      "‘വിഷമിക്കണ്ട’ എന്ന് പറയാതെ തന്നെ, നിങ്ങൾ എനിക്ക് ധൈര്യം തരുന്നു.",
+      "ഈ വീട്ടിലെ ഏറ്റവും വലിയ സമ്പത്ത്: നിങ്ങളുടെ പ്രാർത്ഥനയും സ്നേഹവും.",
+      "ഉപ്പാ അഷറഫ് — നിങ്ങളുടെ ശാന്തത എന്റെ ശക്തി. ഉമ്മാ നൂർജ — നിങ്ങളുടെ സ്‌നേഹം എന്റെ ആശ്വാസം.",
+      "ജീവിതം എവിടെ എത്തിച്ചാലും, വീട്ടിലെ സ്നേഹം തന്നെയാണ് എന്റെ പാത തെളിയിക്കുന്നത്.",
+      "നിങ്ങളുടെ കൈകൾക്ക് വിശ്രമം കിട്ടട്ടെ; നിങ്ങളുടെ മനസ്സിന് സന്തോഷം നിറയട്ടെ."
+    ];
+
+    let autoTimer=null;
+
+    function newThought(){
+      const i=Math.floor(Math.random()*thoughts.length);
+      document.getElementById('thoughtBox').textContent = thoughts[i];
+    }
+
+    function copyThought(){
+      const t=document.getElementById('thoughtBox').textContent;
+      navigator.clipboard?.writeText(t);
+      toast("Copied ✅");
+    }
+
+    function autoMode(){
+      if(autoTimer){
+        clearInterval(autoTimer);
+        autoTimer=null;
+        toast("Auto Mode OFF");
+        return;
+      }
+      autoTimer=setInterval(newThought, 3500);
+      toast("Auto Mode ON ✨");
+    }
+
+    function reveal(){
+      const box=document.getElementById('revealBox');
+      box.style.display = (box.style.display==="block") ? "none" : "block";
+      if(box.style.display==="block") confetti();
+    }
+
+    // Confetti (no library)
+    function confetti(){
+      const n=70;
+      for(let i=0;i<n;i++){
+        const s=document.createElement('span');
+        s.style.position='fixed';
+        s.style.left=(Math.random()*100)+'vw';
+        s.style.top=(-20 - Math.random()*40)+'px';
+        const size=6+Math.random()*8;
+        s.style.width=size+'px';
+        s.style.height=size+'px';
+        s.style.borderRadius='999px';
+        const colors=['#a78bfa','#22d3ee','#34d399','#fbbf24','#f472b6','#60a5fa'];
+        s.style.background=colors[Math.floor(Math.random()*colors.length)];
+        s.style.opacity=0.95;
+        s.style.zIndex=9999;
+        const dur=1100+Math.random()*1400;
+        const x=(Math.random()*2-1)*120;
+        s.animate([
+          { transform:'translate(0,0) rotate(0deg)', opacity:1 },
+          { transform:`translate(${x}px, 110vh) rotate(${360+Math.random()*360}deg)`, opacity:0.9 }
+        ], { duration:dur, easing:'cubic-bezier(.2,.7,.2,1)' });
+        document.body.appendChild(s);
+        setTimeout(()=>s.remove(), dur);
+      }
+    }
+
+    function toast(msg){
+      const t=document.createElement('div');
+      t.textContent=msg;
+      t.style.position='fixed';
+      t.style.left='50%';
+      t.style.bottom='18px';
+      t.style.transform='translateX(-50%)';
+      t.style.padding='10px 12px';
+      t.style.borderRadius='14px';
+      t.style.background='rgba(0,0,0,.55)';
+      t.style.border='1px solid rgba(255,255,255,.18)';
+      t.style.backdropFilter='blur(8px)';
+      t.style.color='#fff';
+      t.style.fontSize='13px';
+      t.style.zIndex=99999;
+      document.body.appendChild(t);
+      setTimeout(()=>t.remove(), 1200);
+    }
+
+    // init
+    newThought();
+  </script>
+</body>
+</html>  
